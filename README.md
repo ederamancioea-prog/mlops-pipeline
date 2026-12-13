@@ -12,6 +12,9 @@ python generate_data.py
 python main.py
 ```
 
+## Estrutura
+
+```
 mlops-pipeline/
 ├── data/
 │   └── raw/
@@ -26,5 +29,6 @@ mlops-pipeline/
 ├── generate_data.py
 ├── main.py
 └── requirements.txt
+```
 
 O resultado é salvo em `outputs/metrics.json`. Os dados são sintéticos, gerados com semente 42; não representam entregas reais.
