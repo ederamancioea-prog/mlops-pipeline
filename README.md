@@ -12,4 +12,19 @@ python generate_data.py
 python main.py
 ```
 
+mlops-pipeline/
+├── data/
+│   └── raw/
+│       └── points.csv       # gerado pelo generate_data.py
+├── src/
+│   ├── data.py              # carregamento e preparação dos dados
+│   ├── train.py             # treinamento do modelo
+│   ├── evaluate.py          # avaliação do modelo
+│   └── predict.py           # predição
+├── outputs/
+│   └── metrics.json         # gerado pelo main.py
+├── generate_data.py
+├── main.py
+└── requirements.txt
+
 O resultado é salvo em `outputs/metrics.json`. Os dados são sintéticos, gerados com semente 42; não representam entregas reais.
