@@ -1,5 +1,5 @@
 # Pipeline de ML para regiões de entrega
-
+## MLops
 Exercício de modularização de um pipeline KMeans com dados sintéticos. Os módulos em `src` carregam e normalizam dados, treinam e avaliam o modelo e classificam um ponto.
 
 No terminal, dentro desta pasta:
